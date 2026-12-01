@@ -62,3 +62,8 @@
     border-radius: 5px;
     margin-top: 25px;
  }
+
+ @font-face {
+    font-family: 'KeepCalm';
+    src: url(../fonts/keep_calm/KeepCalm-Medium.ttf) format('truetype');
+}
