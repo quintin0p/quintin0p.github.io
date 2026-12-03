@@ -3,11 +3,12 @@
     font-family: 'narrow';
     src: url(../fonts/arial_narrow_7/arial_narrow_7.ttf) format(truetype);
 }
-
-body {
-    margin: 0;
-    font-family: 'narrow';
+@font-face {
+    font-family: 'round';
+    src: url(../fonts/rounded_elegance/Rounded\ Elegance\ Regular.otf) format("opentype");
 }
+
+
 
 header {
     position: fixed;
@@ -22,7 +23,6 @@ header {
     background: rgba(255, 255, 255, 0.06);
     backdrop-filter: blur(14px) saturate(160%);
     -webkit-backdrop-filter: blur(14px) saturate(160%);
-    border-bottom: 1px solid rgba(150, 164, 167, 0.2);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.25);
 
     display: flex;
@@ -48,7 +48,37 @@ header {
 main {
     padding: 10%;
     background-color: #1a344c;
+    font-family: 'narrow';
 }
+
+main p{
+    font-size: 25px;
+    letter-spacing: 2px;
+    font-family: 'round';
+    font-weight: bold;
+}
+
+main h3{
+    font-size: 30px;
+}
+
+main .texto{
+    font-size: 50px;
+    font-family: 'narrow';
+}
+
+main a{
+font-size: 35px;
+}
+
+main a{
+    color: #788894;
+}
+
+body{
+   margin: 0;
+}
+
 
 /*  */
 .portfolio {
@@ -69,7 +99,7 @@ main {
 }
 
 .portfolio:hover {
-    color: #CCD0CF;
+    color: #34628e;
     letter-spacing: 18px;
     transform: 0.3s;
     transition: color 1s linear;
@@ -107,6 +137,18 @@ main {
 
 }
 
-.rodape p{
+.rodape .p{
     font-family: 'Mountserrat';
+}
+
+.bloco {
+    background-color: #5c7a90;
+    height: 400px;
+    max-width: 150%;
+    width: 100%;
+    border-radius: 10px;
+}
+
+.bloco:hover{
+    
 }
